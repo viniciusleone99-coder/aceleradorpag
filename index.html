@@ -556,7 +556,7 @@
       </div>
 
       <button type="button" class="checkout-offer" onclick="if(typeof acceptUpsell!=='function'){document.getElementById('kashpay-availability').hidden=false;return;}document.getElementById('kashpay-availability').hidden=true;acceptUpsell('https://checkout.kashpay.com/u/42a6e5f1af478f2f')" style="font-family: 'Poppins'; font-size: 23px; font-weight: 600; line-height: 1.3; color: #ffffff; background-color: #057932; border: none; border-radius: 50px; padding: 13px 7%; cursor: pointer; text-align: center; display: block; margin: auto;">Ajouter l’Accélérateur à ma commande · 39 €</button>
-      <button type="button" class="cta-sub" style="display:block;margin:14px auto;background:none;border:none;color:inherit;text-decoration:underline;cursor:pointer" onclick="if(typeof declineUpsell!=='function'){document.getElementById('kashpay-availability').hidden=false;return;}document.getElementById('kashpay-availability').hidden=true;declineUpsell('https://checkout.kashpay.com/u/42a6e5f1af478f2f')">Non merci, je termine ma commande</button>
+      <a href="#kashpay-availability" style="display:table;margin:14px auto;color:inherit;text-decoration:underline;font-size:0.875rem" onclick="event.preventDefault();if(typeof declineUpsell!=='function'){document.getElementById('kashpay-availability').hidden=false;return;}document.getElementById('kashpay-availability').hidden=true;declineUpsell('https://checkout.kashpay.com/u/42a6e5f1af478f2f')">Continuer sans cette offre</a>
       <p id="kashpay-availability" role="alert" hidden>Le module de paiement KashPay n’est pas disponible. Réessayez dans un instant.</p>
       <div class="cta-sub">🔒 Paiement 100&nbsp;% sécurisé — Accès immédiat</div>
 
